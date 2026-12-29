@@ -1,0 +1,5 @@
+config.py
+__pycache__/
+*.pyc
+monitor_log.txt
+price_history.csv
